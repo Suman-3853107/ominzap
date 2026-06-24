@@ -16,7 +16,7 @@ import yt_dlp
 from parth_dl import InstagramDownloader
 
 app = FastAPI(title="Media Downloader API")
-
+print(yt_dlp.version.__version__)
 # CORS - allow your React frontend's origin(s). Update this list once you
 # know your deployed frontend URL (e.g. https://yourapp.vercel.app).
 app.add_middleware(
